@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+### Added
+- `LICENSE`: MIT. It keeps the copyright notice of flutter_boilerplate, which the kit started from.
+
 ## 2.1.1 (2026-10)
 
 Fixes found while testing [flutter-bloc-skills](https://github.com/afesohromeo/flutter-bloc-skills) on the kit.
