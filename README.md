@@ -94,3 +94,7 @@ See [`CHANGELOG.md`](CHANGELOG.md) for what changed in v2.
 ## Credits
 
 This kit started from [stevenosse/flutter_boilerplate](https://github.com/stevenosse/flutter_boilerplate) by [@stevenosse](https://github.com/stevenosse).
+
+## Licence
+
+[MIT](LICENSE). The kit started from flutter_boilerplate, also MIT; its copyright notice is kept in [LICENSE](LICENSE).
